@@ -1,0 +1,6 @@
+dist
+coverage
+docs
+examples/**/docs
+.mapdoc-cache
+package-lock.json
